@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #1f2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    height: 15vh;
+}
+.btnAdote{
+    background-color: #f97415;
+    color: #ffffff;
+    padding: 1rem;
+    font-size: 1.25rem;
+    border-radius: 10px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.banner{
+    article{
+    border: solid ($color: red);
+    }
+}
